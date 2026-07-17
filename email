@@ -1,0 +1,129 @@
+<h3>Welcome to the real-time HTML editor!</h3>
+<p>Type HTML in the textarea above, and it will magically app<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Match2Pay — Payment Successful</title>
+</head>
+<body style="margin:0; padding:0; background:#EEF0F3; font-family: Arial, Helvetica, sans-serif;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#EEF0F3; padding: 32px 0;">
+<tr><td align="center">
+
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" style="background:#FFFFFF; border-radius:10px; overflow:hidden; box-shadow:0 2px 10px rgba(20,22,28,0.06);">
+
+  <!-- HEADER -->
+  <tr>
+    <td style="background:#0B0D12; padding:26px 32px; border-bottom:3px solid #F2B705;">
+      <table width="100%"><tr>
+        <td style="font-size:20px; font-weight:bold;">
+          <span style="color:#F5F6F8;">match</span><span style="color:#F2B705;">2</span><span style="color:#F5F6F8;">pay</span>
+        </td>
+        <td align="right" style="color:#8B92A3; font-size:12px;">Payment Confirmation</td>
+      </tr></table>
+    </td>
+  </tr>
+
+  <!-- SUCCESS HERO -->
+  <tr>
+    <td style="padding:38px 32px 8px 32px;" align="center">
+      <div style="width:56px; height:56px; border-radius:50%; background:rgba(34,197,94,0.12); border:1px solid rgba(34,197,94,0.35); line-height:56px; margin:0 auto 18px auto; font-size:26px; color:#22C55E;">&#10003;</div>
+      <div style="font-size:20px; font-weight:bold; color:#14161C; margin-bottom:6px;">Payment Successful</div>
+      <div style="font-size:13px; color:#6B7280; max-width:420px; margin:0 auto; line-height:1.6;">
+        Your transaction has been confirmed on the blockchain network and credited. Below you will find a summary and a link to the Proof&nbsp;of&nbsp;Payment document.
+      </div>
+    </td>
+  </tr>
+
+  <!-- AMOUNT CARD -->
+  <tr>
+    <td style="padding:24px 32px 0 32px;">
+      <table width="100%" style="background:#14161C; border-radius:8px;" cellpadding="0" cellspacing="0">
+        <tr>
+          <td style="padding:22px 26px;">
+            <div style="color:#8B92A3; font-size:10px; text-transform:uppercase; letter-spacing:1px; margin-bottom:6px;">Transaction Amount</div>
+            <div style="color:#F5F6F8; font-size:28px; font-weight:bold;">46.50 <span style="font-size:14px; color:#8B92A3; font-weight:normal;">USD</span></div>
+          </td>
+          <td align="right" style="padding:22px 26px;">
+            <span style="display:inline-block; background:rgba(34,197,94,0.16); color:#22C55E; border:1px solid rgba(34,197,94,0.45); padding:5px 14px; border-radius:20px; font-size:11px; font-weight:bold;">&#9679; COMPLETED</span>
+            <div style="color:#8B92A3; font-size:10px; margin-top:8px;">16.07.2026, 09:59:47 CEST</div>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- SUMMARY TABLE -->
+  <tr>
+    <td style="padding:24px 32px 0 32px;">
+      <table width="100%" cellpadding="0" cellspacing="0" style="font-size:13px; color:#14161C;">
+        <tr>
+          <td style="padding:9px 0; border-bottom:1px solid #EDEEF1; color:#6B7280;">Transaction ID </td>
+          <td style="padding:9px 0; border-bottom:1px solid #EDEEF1; text-align:right; font-family:'Courier New',monospace; font-size:12px;">M2P-3794a1b2-994b</td>
+        </tr>
+        <tr>
+          <td style="padding:9px 0; border-bottom:1px solid #EDEEF1; color:#6B7280;">Merchant</td>
+          <td style="padding:9px 0; border-bottom:1px solid #EDEEF1; text-align:right; font-weight:bold;">Broker Demo Sp. z o.o.</td>
+        </tr>
+        <tr>
+          <td style="padding:9px 0; border-bottom:1px solid #EDEEF1; color:#6B7280;">Network / Currency</td>
+          <td style="padding:9px 0; border-bottom:1px solid #EDEEF1; text-align:right; font-weight:bold;">TRON (TRC-20) · USDT</td>
+        </tr>
+        <tr>
+          <td style="padding:9px 0; color:#6B7280;">TXID</td>
+          <td style="padding:9px 0; text-align:right; font-family:'Courier New',monospace; font-size:11px;">3087...2575e</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- PROOF OF PAYMENT LINK CARD -->
+  <tr>
+    <td style="padding:22px 32px 0 32px;">
+      <table cellpadding="0" cellspacing="0" style="background:#F7F8FA; border:1px solid #ECEDF1; border-radius:8px; width:100%;">
+        <tr>
+          <td style="padding:14px 16px; width:40px;">
+            <div style="width:34px; height:34px; border-radius:6px; background:#0B0D12; color:#F2B705; text-align:center; line-height:34px; font-size:10px; font-weight:bold;">&lt;/&gt;</div>
+          </td>
+          <td style="padding:14px 0;">
+            <div style="font-size:13px; font-weight:bold; color:#14161C;">Proof of Payment — POP-2026-0716-3994b</div>
+            <div style="font-size:11px; color:#8B92A3;">The document is available as a webpage — it opens in a browser, no PDF reader required</div>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- CTA BUTTON -->
+  <tr>
+    <td style="padding:24px 32px 8px 32px;" align="center">
+      <a href="#" style="display:inline-block; background:#F2B705; color:#14161C; text-decoration:none; font-weight:bold; font-size:13px; padding:13px 30px; border-radius:6px;">Open Proof of Payment</a>
+      <div style="font-size:10.5px; color:#9AA0AC; margin-top:10px;">The document includes its own "Print / Save as PDF" button if you need a version for your records.</div>
+    </td>
+  </tr>
+
+  <!-- VERIFY LINK -->
+  <tr>
+    <td style="padding:14px 32px 30px 32px;" align="center">
+      <div style="font-size:11px; color:#8B92A3;">You can also verify the transaction directly on <a href="#" style="color:#A0872A; text-decoration:none;">TronScan &#8594;</a></div>
+    </td>
+  </tr>
+
+  <!-- FOOTER -->
+  <tr>
+    <td style="padding:20px 32px; border-top:1px solid #ECEDF1; background:#FAFAFB;">
+      <div style="font-size:11px; color:#9AA0AC; line-height:1.6;">
+        This message was sent automatically by Match2Pay in connection with your transaction. Please do not reply. If you have any questions, contact the broker where the payment was made.
+      </div>
+      <div style="font-size:11px; color:#6B7280; margin-top:10px;">
+        <b style="color:#14161C;">Match2Pay</b> · match2pay.com · support@match2pay.com
+      </div>
+    </td>
+  </tr>
+
+</table>
+
+</td></tr>
+</table>
+</body>
+</html>ear in the frame below.</p> 
